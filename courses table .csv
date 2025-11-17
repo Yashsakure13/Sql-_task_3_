@@ -1,0 +1,700 @@
+﻿course_code,course_title,credits,instructor_id
+CSCI 101,Introduction to Programming,3,1
+MATH 150,Calculus I,4,2
+HIST 201,World Civilizations,3,3
+ENGL 105,Composition and Rhetoric,3,4
+PHYS 120,General Physics I,4,5
+BIOL 110,General Biology,4,6
+CHEM 103,Introductory Chemistry,4,7
+PSYC 101,General Psychology,3,8
+SOCI 210,Introduction to Sociology,3,9
+ECON 202,Macroeconomics,3,10
+ARTS 102,Art History Survey,3,11
+MUSI 100,Music Appreciation,3,12
+GEOG 101,Physical Geography,3,13
+PHIL 105,Critical Thinking,3,14
+SPAN 111,Elementary Spanish I,4,15
+FREN 111,Elementary French I,4,16
+LITR 305,Shakespearean Drama,3,17
+JAPN 101,Introductory Japanese,4,18
+MKTG 310,Principles of Marketing,3,19
+ACCT 205,Financial Accounting,3,20
+FINC 301,Corporate Finance,3,21
+MGMT 305,Organizational Behavior,3,22
+ITEC 400,Database Systems,3,23
+NURS 320,Human Anatomy,4,24
+EDUC 415,Educational Psychology,3,25
+CRIM 250,Criminal Justice System,3,26
+POLI 101,American Government,3,27
+COMM 230,Public Speaking,3,28
+THEA 150,Introduction to Theatre,3,29
+ASTR 101,Introduction to Astronomy,3,30
+WRLD 220,Global Cultures,3,31
+MATH 251,Calculus II,4,32
+CSCI 202,Data Structures,4,33
+HIST 340,Modern European History,3,34
+ENGL 210,American Literature,3,35
+PHYS 121,General Physics II,4,36
+BIOL 240,Genetics,4,37
+CHEM 215,Organic Chemistry I,4,38
+PSYC 330,Abnormal Psychology,3,39
+SOCI 315,Social Inequality,3,40
+ECON 203,Microeconomics,3,41
+ARTS 305,Digital Photography,3,42
+MUSI 210,Music Theory I,3,43
+GEOG 320,GIS Fundamentals,3,44
+PHIL 210,Ethics,3,45
+SPAN 211,Intermediate Spanish,4,46
+FREN 211,Intermediate French,4,47
+LITR 420,Victorian Literature,3,48
+JAPN 201,Intermediate Japanese,4,49
+MKTG 420,Consumer Behavior,3,50
+ACCT 310,Managerial Accounting,3,51
+FINC 405,Investment Analysis,3,52
+MGMT 425,Leadership,3,53
+ITEC 450,Network Security,3,54
+NURS 410,Pharmacology,4,55
+EDUC 305,Classroom Management,3,56
+CRIM 310,Criminology,3,57
+POLI 350,International Relations,3,58
+COMM 410,Interpersonal Communication,3,59
+THEA 320,Acting Techniques,3,60
+ASTR 301,Astrophysics,3,61
+WRLD 330,Comparative Religions,3,62
+MATH 300,Linear Algebra,3,63
+CSCI 315,Operating Systems,4,64
+HIST 450,US Diplomatic History,3,65
+ENGL 350,Creative Writing: Fiction,3,66
+PHYS 305,Thermodynamics,3,67
+BIOL 330,Microbiology,4,68
+CHEM 305,Physical Chemistry,4,69
+PSYC 440,Cognitive Psychology,3,70
+SOCI 401,Qualitative Methods,3,71
+ECON 410,Econometrics,3,72
+ARTS 420,Sculpture Workshop,3,73
+MUSI 315,Jazz History,3,74
+GEOG 410,Urban Planning,3,75
+PHIL 340,Political Philosophy,3,76
+SPAN 350,Spanish Culture,3,77
+FREN 340,French Literature,3,78
+LITR 310,World Mythology,3,79
+JAPN 305,Advanced Japanese,3,80
+MKTG 350,Digital Marketing,3,81
+ACCT 415,Auditing,3,82
+FINC 420,Financial Modeling,3,83
+MGMT 450,Strategic Management,3,84
+ITEC 305,Web Development,3,85
+NURS 350,Pathophysiology,4,86
+EDUC 440,Special Education,3,87
+CRIM 405,Forensic Science,3,88
+POLI 410,Constitutional Law,3,89
+COMM 340,Media Ethics,3,90
+THEA 410,Stage Directing,3,91
+ASTR 405,Planetary Science,3,92
+WRLD 450,Global Conflict,3,93
+MATH 355,Differential Equations,3,94
+CSCI 420,Artificial Intelligence,4,95
+HIST 310,History of Science,3,96
+ENGL 405,Poetry Workshop,3,97
+PHYS 410,Quantum Mechanics,4,98
+BIOL 405,Ecology,4,99
+CHEM 415,Analytical Chemistry,4,100
+PSYC 450,Developmental Psychology,3,101
+SOCI 430,Population Studies,3,102
+ECON 450,Public Finance,3,103
+ARTS 450,Advanced Drawing,3,104
+MUSI 420,Composition,3,105
+GEOG 350,Climate Change,3,106
+PHIL 415,Existentialism,3,107
+SPAN 410,Advanced Grammar,3,108
+FREN 420,French Cinema,3,109
+LITR 440,Postcolonial Literature,3,110
+JAPN 410,Japanese Linguistics,3,111
+MKTG 480,Marketing Research,3,112
+ACCT 450,Taxation,3,113
+FINC 440,Derivatives,3,114
+MGMT 480,Entrepreneurship,3,115
+ITEC 490,Senior Project,3,116
+NURS 450,Community Health,4,117
+EDUC 480,Student Teaching Seminar,3,118
+CRIM 450,Cybercrime,3,119
+POLI 480,Political Theory,3,120
+COMM 450,Crisis Communication,3,121
+THEA 450,Costume Design,3,122
+ASTR 450,Cosmology,3,123
+WRLD 480,International Law,3,124
+MATH 410,Abstract Algebra,4,125
+CSCI 450,Machine Learning,4,126
+HIST 490,Seminar in Local History,3,127
+ENGL 490,Literary Theory,3,128
+PHYS 450,Solid State Physics,4,129
+BIOL 480,Biostatistics,3,130
+CHEM 480,Spectroscopy,4,131
+PSYC 490,Thesis Research,3,132
+SOCI 490,Independent Study,3,133
+ECON 490,Economic Development,3,134
+ARTS 490,Studio Art Capstone,3,135
+MUSI 490,Performance Seminar,3,136
+GEOG 490,Field Methods,3,137
+PHIL 490,Senior Seminar,3,138
+SPAN 490,Contemporary Spain,3,139
+FREN 490,Advanced Film Study,3,140
+LITR 499,Senior Thesis,3,141
+JAPN 490,Classical Japanese Lit,3,142
+MKTG 499,Marketing Capstone,3,143
+ACCT 499,Accounting Practicum,3,144
+FINC 499,Advanced Trading,3,145
+MGMT 499,Global Strategy,3,146
+ITEC 499,Cybersecurity Internship,3,147
+NURS 499,Clinical Rotation,5,148
+EDUC 499,Capstone Project,3,149
+CRIM 499,Advanced Policing,3,150
+POLI 499,Mock Trial,3,151
+COMM 499,Portfolio Creation,3,152
+THEA 499,Production Workshop,3,153
+ASTR 499,Observational Astronomy,3,154
+WRLD 499,Model UN,3,155
+MATH 499,Complex Analysis,4,156
+CSCI 499,Game Development,3,157
+HIST 105,African History,3,158
+ENGL 110,Business Writing,3,159
+PHYS 205,Modern Physics,4,160
+BIOL 210,Plant Biology,4,161
+CHEM 201,Inorganic Chemistry,4,162
+PSYC 250,Social Psychology,3,163
+SOCI 105,Cultural Anthropology,3,164
+ECON 305,International Trade,3,165
+ARTS 210,Ceramics I,3,166
+MUSI 250,Ethnomusicology,3,167
+GEOG 205,Human Geography,3,168
+PHIL 205,Logic and Reasoning,3,169
+SPAN 112,Elementary Spanish II,4,170
+FREN 112,Elementary French II,4,171
+LITR 210,Children's Literature,3,172
+JAPN 102,Introductory Japanese II,4,173
+MKTG 320,Sales Management,3,174
+ACCT 320,Cost Accounting,3,175
+FINC 310,Risk Management,3,176
+MGMT 320,Supply Chain Mgt,3,177
+ITEC 310,Cloud Computing,3,178
+NURS 330,Maternal Health,4,179
+EDUC 310,Reading Instruction,3,180
+CRIM 320,Victimology,3,181
+POLI 205,Political Behavior,3,182
+COMM 310,Public Relations,3,183
+THEA 205,Voice and Movement,3,184
+ASTR 205,Solar System,3,185
+WRLD 305,Global Economics,3,186
+MATH 200,Discrete Mathematics,3,187
+CSCI 320,Software Engineering,4,188
+HIST 320,Medieval History,3,189
+ENGL 310,Technical Writing,3,190
+PHYS 310,Classical Mechanics,4,191
+BIOL 340,Immunology,4,192
+CHEM 310,Biochemistry I,4,193
+PSYC 350,Health Psychology,3,194
+SOCI 330,Sociology of Health,3,195
+ECON 315,Money and Banking,3,196
+ARTS 315,Painting I,3,197
+MUSI 320,World Music,3,198
+GEOG 330,Weather and Climate,3,199
+PHIL 310,Epistemology,3,200
+SPAN 310,Hispanic Film,3,201
+FREN 310,French History,3,202
+LITR 330,Science Fiction,3,203
+JAPN 310,Japanese Pop Culture,3,204
+MKTG 410,Service Marketing,3,205
+ACCT 420,Forensic Accounting,3,206
+FINC 430,Behavioral Finance,3,207
+MGMT 435,Human Resources,3,208
+ITEC 410,Mobile App Dev,3,209
+NURS 420,Geriatric Nursing,4,210
+EDUC 420,Assessment in Education,3,211
+CRIM 410,Juvenile Delinquency,3,212
+POLI 420,Public Administration,3,213
+COMM 350,Digital Media Production,3,214
+THEA 330,Playwriting,3,215
+ASTR 310,Galaxies and Cosmos,3,216
+WRLD 350,Development Studies,3,217
+MATH 420,Topology,4,218
+CSCI 430,Computer Graphics,4,219
+HIST 410,Cold War,3,220
+ENGL 410,Nonfiction Workshop,3,221
+PHYS 420,Electromagnetism,4,222
+BIOL 410,Virology,4,223
+CHEM 420,Polymer Chemistry,4,224
+PSYC 460,Neuroscience,3,225
+SOCI 440,Urban Sociology,3,226
+ECON 460,Labor Economics,3,227
+ARTS 460,Photography Portfolio,3,228
+MUSI 430,Conducting,3,229
+GEOG 420,Environmental Policy,3,230
+PHIL 420,Philosophy of Mind,3,231
+SPAN 420,Spanish American Lit,3,232
+FREN 430,Contemporary French,3,233
+LITR 460,African American Lit,3,234
+JAPN 420,Manga and Anime,3,235
+MKTG 490,Global Marketing,3,236
+ACCT 460,Government Accounting,3,237
+FINC 450,Real Estate Finance,3,238
+MGMT 460,Operations Management,3,239
+ITEC 470,Data Warehousing,3,240
+NURS 460,Critical Care Nursing,4,241
+EDUC 460,Teaching ELL Students,3,242
+CRIM 460,Homeland Security,3,243
+POLI 470,Comparative Politics,3,244
+COMM 460,Digital Storytelling,3,245
+THEA 460,Set Design,3,246
+ASTR 460,High Energy Astrophysics,3,247
+WRLD 470,Human Rights,3,248
+MATH 430,Numerical Analysis,4,249
+CSCI 470,Parallel Computing,4,250
+HIST 120,Asian History,3,251
+ENGL 220,British Literature,3,252
+PHYS 210,Optics,4,253
+BIOL 220,Zoology,4,254
+CHEM 210,Quantitative Analysis,4,255
+PSYC 260,Cognitive Science,3,256
+SOCI 220,Sociology of Media,3,257
+ECON 320,Game Theory,3,258
+ARTS 220,Printmaking,3,259
+MUSI 260,Opera History,3,260
+GEOG 210,World Regional Geography,3,261
+PHIL 215,Metaphysics,3,262
+SPAN 212,Intermediate Spanish II,4,263
+FREN 212,Intermediate French II,4,264
+LITR 220,Romanticism,3,265
+JAPN 202,Intermediate Japanese II,4,266
+MKTG 330,Integrated Marketing Comm,3,267
+ACCT 330,Advanced Accounting,3,268
+FINC 320,Working Capital Mgt,3,269
+MGMT 330,Project Management,3,270
+ITEC 320,IT Ethics and Law,3,271
+NURS 340,Pediatric Nursing,4,272
+EDUC 320,Learning Technologies,3,273
+CRIM 330,Criminal Procedure,3,274
+POLI 301,Political Research Methods,3,275
+COMM 320,Organizational Comm,3,276
+THEA 210,Improvisation,3,277
+ASTR 210,Life in the Universe,3,278
+WRLD 310,Globalization,3,279
+MATH 310,Abstract Mathematics,3,280
+CSCI 330,Database Design,4,281
+HIST 330,Public History,3,282
+ENGL 320,Modern Poetry,3,283
+PHYS 320,Statistical Mechanics,4,284
+BIOL 350,Neurobiology,4,285
+CHEM 320,Environmental Chemistry,4,286
+PSYC 360,Human Factors,3,287
+SOCI 340,Race and Ethnicity,3,288
+ECON 330,Econometrics II,3,289
+ARTS 330,Digital Illustration,3,290
+MUSI 330,Film Music,3,291
+GEOG 340,Hydrology,3,292
+PHIL 320,Philosophy of Science,3,293
+SPAN 320,Conversation and Culture,3,294
+FREN 320,Business French,3,295
+LITR 340,Creative Nonfiction,3,296
+JAPN 320,Japanese Business Culture,3,297
+MKTG 430,Customer Relationship Mgt,3,298
+ACCT 430,Internal Audit,3,299
+FINC 445,Hedge Funds,3,300
+MGMT 440,Business Ethics,3,301
+ITEC 420,Information Security Mgmt,3,302
+NURS 430,Mental Health Nursing,4,303
+EDUC 430,Curriculum Design,3,304
+CRIM 420,Organized Crime,3,305
+POLI 430,International Organizations,3,306
+COMM 430,Advanced Public Speaking,3,307
+THEA 340,Costume Construction,3,308
+ASTR 410,High-Performance Computing,3,309
+WRLD 410,Refugee Studies,3,310
+MATH 440,Partial Diff Equations,4,311
+CSCI 440,Distributed Systems,4,312
+HIST 420,Modern Middle East,3,313
+ENGL 420,Technical Editing,3,314
+PHYS 430,Nuclear Physics,4,315
+BIOL 420,Marine Biology,4,316
+CHEM 430,Polymer Synthesis,4,317
+PSYC 470,Counseling Techniques,3,318
+SOCI 450,Gender Studies,3,319
+ECON 470,Environmental Economics,3,320
+ARTS 470,Video Art,3,321
+MUSI 440,Music History Since 1900,3,322
+GEOG 430,Remote Sensing,3,323
+PHIL 430,Aesthetics,3,324
+SPAN 430,Spanish Translation,3,325
+FREN 440,French Poetry,3,326
+LITR 470,Contemporary Fiction,3,327
+JAPN 430,Modern Japanese History,3,328
+MKTG 440,Sales Force Management,3,329
+ACCT 440,Governmental Accounting,3,330
+FINC 460,Fixed Income Securities,3,331
+MGMT 470,Non-Profit Management,3,332
+ITEC 430,Machine Vision,3,333
+NURS 440,Public Health Nursing,4,334
+EDUC 470,Teaching Science,3,335
+CRIM 430,Constitutional Issues in Law,3,336
+POLI 440,Conflict Resolution,3,337
+COMM 440,Advanced PR,3,338
+THEA 420,Dramaturgy,3,339
+ASTR 420,Relativity,3,340
+WRLD 420,Global Health,3,341
+MATH 450,Math Modeling,4,342
+CSCI 460,Compiler Design,4,343
+HIST 430,American West,3,344
+ENGL 430,Children's Literature II,3,345
+PHYS 440,Plasma Physics,4,346
+BIOL 430,Toxicology,4,347
+CHEM 440,Polymer Characterization,4,348
+PSYC 480,Forensic Psychology,3,349
+SOCI 460,Sociology of Religion,3,350
+ECON 480,Behavioral Economics,3,351
+ARTS 480,Advanced Painting,3,352
+MUSI 450,Symphonic Literature,3,353
+GEOG 440,GIS Applications,3,354
+PHIL 440,Philosophy of Language,3,355
+SPAN 440,Spanish Drama,3,356
+FREN 450,French Art History,3,357
+LITR 480,Modern Drama,3,358
+JAPN 440,Japanese Women's Lit,3,359
+MKTG 450,Retail Management,3,360
+ACCT 465,Financial Statement Analysis,3,361
+FINC 470,International Finance,3,362
+MGMT 485,Crisis Management,3,363
+ITEC 440,AI Ethics,3,364
+NURS 470,Acute Care,4,365
+EDUC 450,Multicultural Education,3,366
+CRIM 470,White-Collar Crime,3,367
+POLI 450,Comparative Political Systems,3,368
+COMM 470,Journalism Capstone,3,369
+THEA 430,Lighting Design,3,370
+ASTR 430,Computational Astronomy,3,371
+WRLD 430,International Migration,3,372
+MATH 460,Combinatorics,4,373
+CSCI 480,Robotics,4,374
+HIST 440,Russian History,3,375
+ENGL 440,Technical Communication,3,376
+PHYS 460,Computational Physics,4,377
+BIOL 440,Field Ecology,4,378
+CHEM 450,Advanced Organic Chemistry,4,379
+PSYC 495,Research Seminar,3,380
+SOCI 470,Social Movements,3,381
+ECON 495,Advanced Microeconomics,3,382
+ARTS 495,Art Therapy,3,383
+MUSI 460,Aural Skills,3,384
+GEOG 450,Water Resources,3,385
+PHIL 450,Medical Ethics,3,386
+SPAN 450,Latin American Culture,3,387
+FREN 460,Quebecois Literature,3,388
+LITR 495,Modernist Literature,3,389
+JAPN 450,Japanese Mythology,3,390
+MKTG 460,Marketing Analytics,3,391
+ACCT 470,International Accounting,3,392
+FINC 480,Venture Capital,3,393
+MGMT 490,Ethics and Society,3,394
+ITEC 455,Big Data,3,395
+NURS 480,Nursing Informatics,4,396
+EDUC 495,Action Research,3,397
+CRIM 480,Drug Abuse and Crime,3,398
+POLI 460,Campaigns and Elections,3,399
+COMM 480,Crisis Management II,3,400
+THEA 440,Theatre History II,3,401
+ASTR 440,Space Missions,3,402
+WRLD 460,Global Environmental Issues,3,403
+MATH 470,Real Analysis,4,404
+CSCI 495,Operating Systems II,4,405
+HIST 455,Digital History,3,406
+ENGL 450,Shakespeare,3,407
+PHYS 470,Relativity II,4,408
+BIOL 450,Cell Culture,4,409
+CHEM 460,Biochemistry II,4,410
+PSYC 400,Psychology of Language,3,411
+SOCI 480,Family Sociology,3,412
+ECON 400,History of Economic Thought,3,413
+ARTS 400,Digital Sculpture,3,414
+MUSI 410,Orchestration,3,415
+GEOG 460,Geopolitics,3,416
+PHIL 460,Philosophy of Religion,3,417
+SPAN 460,Advanced Writing,3,418
+FREN 470,French Drama,3,419
+LITR 400,Medieval Literature,3,420
+JAPN 460,Japanese Film,3,421
+MKTG 470,B2B Marketing,3,422
+ACCT 480,Advanced Auditing,3,423
+FINC 490,Portfolio Management,3,424
+MGMT 400,Small Business Management,3,425
+ITEC 460,Data Mining,3,426
+NURS 490,Clinical Research,4,427
+EDUC 400,Teaching Math,3,428
+CRIM 401,Criminal Profiling,3,429
+POLI 402,Public Policy Analysis,3,430
+COMM 403,Nonverbal Communication,3,431
+THEA 404,Musical Theatre History,3,432
+ASTR 406,Space Exploration,3,433
+WRLD 407,Refugee Law,3,434
+MATH 408,Set Theory,4,435
+CSCI 409,Formal Languages,4,436
+HIST 411,US Women's History,3,437
+ENGL 412,Modern Drama,3,438
+PHYS 413,Computational Physics II,4,439
+BIOL 414,Plant Physiology,4,440
+CHEM 416,Medicinal Chemistry,4,441
+PSYC 417,Industrial Psychology,3,442
+SOCI 418,Criminology II,3,443
+ECON 419,Public Sector Economics,3,444
+ARTS 421,Ceramics II,3,445
+MUSI 422,Acoustics,3,446
+GEOG 423,Urban Geography,3,447
+PHIL 424,Existential Ethics,3,448
+SPAN 425,Caribbean Literature,3,449
+FREN 426,French Revolution,3,450
+LITR 427,Restoration Drama,3,451
+JAPN 428,Japanese Media Studies,3,452
+MKTG 429,Non-Profit Marketing,3,453
+ACCT 431,Tax Planning,3,454
+FINC 432,Mergers and Acquisitions,3,455
+MGMT 433,Change Management,3,456
+ITEC 434,Advanced Networks,3,457
+NURS 435,Oncology Nursing,4,458
+EDUC 436,Gifted Education,3,459
+CRIM 437,Cyber Warfare,3,460
+POLI 438,Middle East Politics,3,461
+COMM 439,Health Communication,3,462
+THEA 441,Acting Workshop,3,463
+ASTR 442,Interstellar Medium,3,464
+WRLD 443,Post-Conflict Justice,3,465
+MATH 444,Applied Statistics,4,466
+CSCI 445,Human-Computer Interaction,4,467
+HIST 446,South Asian History,3,468
+ENGL 447,Victorian Poetry,3,469
+PHYS 448,General Relativity,4,470
+BIOL 449,Developmental Biology,4,471
+CHEM 451,Quantum Chemistry,4,472
+PSYC 452,Experimental Psychology,3,473
+SOCI 453,Sociology of Culture,3,474
+ECON 454,Financial Crises,3,475
+ARTS 456,Printmaking II,3,476
+MUSI 457,Choral Arranging,3,477
+GEOG 458,Geographic Data Science,3,478
+PHIL 459,Philosophy of Science II,3,479
+SPAN 461,Mexican Literature,3,480
+FREN 462,French Translation,3,481
+LITR 463,African Literature,3,482
+JAPN 464,Japanese Culture,3,483
+MKTG 465,Social Media Strategy,3,484
+ACCT 466,Advanced Taxation,3,485
+FINC 467,Fixed Income II,3,486
+MGMT 468,Entrepreneurship II,3,487
+ITEC 469,Cloud Security,3,488
+NURS 471,Emergency Nursing,4,489
+EDUC 472,Learning Disabilities,3,490
+CRIM 473,Intelligence Analysis,3,491
+POLI 474,Political Communication,3,492
+COMM 475,PR Campaigns,3,493
+THEA 476,Sound Design,3,494
+ASTR 477,Instrumentation,3,495
+WRLD 478,Global Ethics,3,496
+MATH 479,Complex Variables,4,497
+CSCI 481,Mobile Development II,4,498
+HIST 482,Modern China,3,499
+ENGL 483,Literary Criticism,3,500
+PHYS 484,Computational Methods,4,501
+BIOL 485,Biophysics,4,502
+CHEM 486,Inorganic Synthesis,4,503
+PSYC 487,Clinical Assessment,3,504
+SOCI 488,Sociology of Education,3,505
+ECON 489,Monetary Policy,3,506
+ARTS 491,Studio Practices,3,507
+MUSI 492,Music Technology,3,508
+GEOG 493,Disaster Management,3,509
+PHIL 494,Existentialism II,3,510
+SPAN 495,Bilingualism,3,511
+FREN 496,French Civilization,3,512
+LITR 497,Contemporary Drama,3,513
+JAPN 498,Japanese History II,3,514
+MKTG 491,Integrated Marketing Comm II,3,515
+ACCT 492,Advanced Managerial Acct,3,516
+FINC 493,Equity Valuation,3,517
+MGMT 494,Global Business Law,3,518
+ITEC 495,Network Forensics,3,519
+NURS 496,Advanced Pharmacology,4,520
+EDUC 497,Teaching English,3,521
+CRIM 498,Security Management,3,522
+POLI 403,Environmental Policy,3,523
+COMM 404,Media Law,3,524
+THEA 405,Directing II,3,525
+ASTR 407,Planetary Geology,3,526
+WRLD 408,Global Justice,3,527
+MATH 409,Topology II,4,528
+CSCI 411,AI Planning,4,529
+HIST 413,African History II,3,530
+ENGL 414,Creative Writing: Poetry,3,531
+PHYS 415,Optics II,4,532
+BIOL 416,Zoology II,4,533
+CHEM 417,Quantitative Analysis II,4,534
+PSYC 418,Cognitive Science II,3,535
+SOCI 419,Sociology of Media II,3,536
+ECON 421,Game Theory II,3,537
+ARTS 422,Printmaking III,3,538
+MUSI 423,Opera History II,3,539
+GEOG 424,World Regional Geography II,3,540
+PHIL 425,Metaphysics II,3,541
+SPAN 426,Intermediate Spanish III,4,542
+FREN 427,Intermediate French III,4,543
+LITR 428,Romanticism II,3,544
+JAPN 429,Intermediate Japanese III,4,545
+MKTG 431,Integrated Marketing Comm II,3,546
+ACCT 432,Advanced Accounting II,3,547
+FINC 433,Working Capital Mgt II,3,548
+MGMT 434,Project Management II,3,549
+ITEC 435,IT Ethics and Law II,3,550
+NURS 436,Pediatric Nursing II,4,551
+EDUC 437,Learning Technologies II,3,552
+CRIM 438,Criminal Procedure II,3,553
+POLI 439,Political Research Methods II,3,554
+COMM 441,Organizational Comm II,3,555
+THEA 442,Improvisation II,3,556
+ASTR 443,Life in the Universe II,3,557
+WRLD 444,Globalization II,3,558
+MATH 445,Discrete Mathematics II,3,559
+CSCI 446,Database Design II,4,560
+HIST 447,Public History II,3,561
+ENGL 448,Modern Poetry II,3,562
+PHYS 449,Statistical Mechanics II,4,563
+BIOL 451,Neurobiology II,4,564
+CHEM 452,Environmental Chemistry II,4,565
+PSYC 453,Human Factors II,3,566
+SOCI 454,Race and Ethnicity II,3,567
+ECON 455,Econometrics III,3,568
+ARTS 457,Digital Illustration II,3,569
+MUSI 458,Film Music II,3,570
+GEOG 459,Hydrology II,3,571
+PHIL 461,Philosophy of Science III,3,572
+SPAN 462,Conversation and Culture II,3,573
+FREN 463,Business French II,3,574
+LITR 464,Creative Nonfiction II,3,575
+JAPN 465,Japanese Business Culture II,3,576
+MKTG 466,Customer Relationship Mgt II,3,577
+ACCT 467,Internal Audit II,3,578
+FINC 468,Hedge Funds II,3,579
+MGMT 469,Business Ethics II,3,580
+ITEC 471,Information Security Mgmt II,3,581
+NURS 472,Mental Health Nursing II,4,582
+EDUC 473,Curriculum Design II,3,583
+CRIM 474,Organized Crime II,3,584
+POLI 475,International Organizations II,3,585
+COMM 476,Advanced Public Speaking II,3,586
+THEA 477,Costume Construction II,3,587
+ASTR 478,High-Performance Computing II,3,588
+WRLD 479,Refugee Studies II,3,589
+MATH 481,Partial Diff Equations II,4,590
+CSCI 482,Distributed Systems II,4,591
+HIST 483,Modern Middle East II,3,592
+ENGL 484,Technical Editing II,3,593
+PHYS 485,Nuclear Physics II,4,594
+BIOL 486,Marine Biology II,4,595
+CHEM 487,Polymer Synthesis II,4,596
+PSYC 488,Counseling Techniques II,3,597
+SOCI 489,Gender Studies II,3,598
+ECON 491,Environmental Economics II,3,599
+ARTS 492,Video Art II,3,600
+MUSI 493,Music History Since 1900 II,3,601
+GEOG 494,Remote Sensing II,3,602
+PHIL 495,Aesthetics II,3,603
+SPAN 496,Spanish Translation II,3,604
+FREN 497,French Poetry II,3,605
+LITR 498,Contemporary Fiction II,3,606
+JAPN 499,Modern Japanese History II,3,607
+MKTG 500,Sales Force Management II,3,608
+ACCT 501,Governmental Accounting II,3,609
+FINC 502,Fixed Income Securities II,3,610
+MGMT 503,Non-Profit Management II,3,611
+ITEC 504,Machine Vision II,3,612
+NURS 505,Public Health Nursing II,4,613
+EDUC 506,Teaching Science II,3,614
+CRIM 507,Constitutional Issues in Law II,3,615
+POLI 508,Conflict Resolution II,3,616
+COMM 509,Advanced PR II,3,617
+THEA 510,Dramaturgy II,3,618
+ASTR 511,Relativity II,3,619
+WRLD 512,Global Health II,3,620
+MATH 513,Math Modeling II,4,621
+CSCI 514,Compiler Design II,4,622
+HIST 515,American West II,3,623
+ENGL 516,Children's Literature III,3,624
+PHYS 517,Plasma Physics II,4,625
+BIOL 518,Toxicology II,4,626
+CHEM 519,Polymer Characterization II,4,627
+PSYC 521,Forensic Psychology II,3,628
+SOCI 522,Sociology of Religion II,3,629
+ECON 523,Behavioral Economics II,3,630
+ARTS 524,Advanced Painting II,3,631
+MUSI 525,Symphonic Literature II,3,632
+GEOG 526,GIS Applications II,3,633
+PHIL 527,Philosophy of Language II,3,634
+SPAN 528,Spanish Drama II,3,635
+FREN 529,French Art History II,3,636
+LITR 530,Modern Drama II,3,637
+JAPN 531,Japanese Women's Lit II,3,638
+MKTG 532,Retail Management II,3,639
+ACCT 533,Financial Statement Analysis II,3,640
+FINC 534,International Finance II,3,641
+MGMT 535,Crisis Management II,3,642
+ITEC 536,AI Ethics II,3,643
+NURS 537,Acute Care II,4,644
+EDUC 538,Multicultural Education II,3,645
+CRIM 539,White-Collar Crime II,3,646
+POLI 541,Comparative Political Systems II,3,647
+COMM 542,Journalism Capstone II,3,648
+THEA 543,Lighting Design II,3,649
+ASTR 544,Computational Astronomy II,3,650
+WRLD 545,International Migration II,3,651
+MATH 546,Combinatorics II,4,652
+CSCI 547,Robotics II,4,653
+HIST 548,Russian History II,3,654
+ENGL 549,Technical Communication II,3,655
+PHYS 551,Computational Physics III,4,656
+BIOL 552,Field Ecology II,4,657
+CHEM 553,Advanced Organic Chemistry II,4,658
+PSYC 554,Research Seminar II,3,659
+SOCI 555,Social Movements II,3,660
+ECON 556,Advanced Microeconomics II,3,661
+ARTS 557,Art Therapy II,3,662
+MUSI 558,Aural Skills II,3,663
+GEOG 559,Water Resources II,3,664
+PHIL 561,Medical Ethics II,3,665
+SPAN 562,Latin American Culture II,3,666
+FREN 563,Quebecois Literature II,3,667
+LITR 564,Modernist Literature II,3,668
+JAPN 565,Japanese Mythology II,3,669
+MKTG 566,Marketing Analytics II,3,670
+ACCT 567,International Accounting II,3,671
+FINC 568,Venture Capital II,3,672
+MGMT 569,Ethics and Society II,3,673
+ITEC 571,Big Data II,3,674
+NURS 572,Nursing Informatics II,4,675
+EDUC 573,Action Research II,3,676
+CRIM 574,Drug Abuse and Crime II,3,677
+POLI 575,Campaigns and Elections II,3,678
+COMM 576,Crisis Management III,3,679
+THEA 577,Theatre History III,3,680
+ASTR 578,Space Missions II,3,681
+WRLD 579,Global Environmental Issues II,3,682
+MATH 581,Real Analysis II,4,683
+CSCI 582,Robotics III,4,684
+HIST 583,Digital History II,3,685
+ENGL 584,Shakespeare II,3,686
+PHYS 585,Relativity III,4,687
+BIOL 586,Cell Culture II,4,688
+CHEM 587,Biochemistry III,4,689
+PSYC 588,Psychology of Language II,3,690
+SOCI 589,Family Sociology II,3,691
+ECON 591,History of Economic Thought II,3,692
+ARTS 592,Digital Sculpture II,3,693
+MUSI 593,Orchestration II,3,694
+GEOG 594,Geopolitics II,3,695
+PHIL 595,Philosophy of Religion II,3,696
+SPAN 596,Advanced Writing II,3,697
+FREN 597,French Drama II,3,698
+LITR 598,Medieval Literature II,3,699
